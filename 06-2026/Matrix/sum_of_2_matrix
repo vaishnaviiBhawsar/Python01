@@ -1,0 +1,35 @@
+r = int(input("enter number of rows"))
+c = int(input("enter num of cols"))
+
+matrix1 = []
+
+for i in range(r):
+    row = []
+    for j in range(c):
+        x = int(input("enter elemnts of matrix 1"))
+        row.append(x)
+    matrix1.append(row)
+
+print(matrix1)
+
+matrix2 = []
+
+for i in range(r):
+    row = []
+    for j in range(c):
+        x = int(input("enter elemnts of matrix 2"))
+        row.append(x)
+    matrix2.append(row)
+
+print(matrix2)   
+
+matrix3 = []
+
+for i in range(r):
+    row = []
+    for j in range(c):
+        summ = matrix1[i][j]+matrix2[i][j]
+        row.append(summ)
+    matrix3.append(row)
+    
+print("sum of 2 matrix is:",matrix3)

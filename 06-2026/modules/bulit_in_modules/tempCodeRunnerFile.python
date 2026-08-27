@@ -1,0 +1,5 @@
+import re
+text = "python is easy "
+
+res = re.match(r"python",text)
+print(res.group())

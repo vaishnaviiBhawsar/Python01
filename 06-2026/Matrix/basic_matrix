@@ -1,0 +1,31 @@
+l = [
+    [3,4,],
+
+    [5,6]
+
+    ]
+
+for i in l:
+    for j in i:
+      print(j) 
+
+
+l = [
+    [1,2,3,[4,5,[6,7,4,8,[9,2,1,2]]]]
+    ]
+print(l[0][3][2][2])
+
+'''
+#list comprehension
+# d = [i*i for i in range(21) if i%2 == 0 ]
+# print(d)
+
+l = [
+    [3,4,],
+
+    [5,6]
+
+    ]
+for i in range(len(l)):
+    for j in l[i]:
+        print(j) '''

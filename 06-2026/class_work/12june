@@ -1,0 +1,81 @@
+#create fuction
+'''
+def hello():
+    print("This is first function")
+
+hello()
+'''
+#==========================================
+# if we call function before defining it shown an error
+'''
+hello()
+
+def hello():
+    print("This is first function")
+'''
+#========================================
+'''
+def sum():
+    a = 10
+    b = 20
+    c = a + b
+    print("sum is",c)
+    
+sum()
+'''
+#========================================
+'''
+def welcome():
+    print("welcome guys")
+
+def hello():
+    print("hello world")
+    welcome()
+
+def sum(x,y):
+    hello()
+    c = x+y
+    print("sum is",c)
+
+sum(10,20)
+'''
+#====================================================
+
+'''
+def sum (x,y):
+    c = x + y
+    print("sum is ",c)
+
+a = int(input("enter a"))
+b = int(input("enter b"))
+sum(a,b)
+'''
+#======================================
+'''
+def sum (a,b):
+    c = a + b
+    print("sum is" ,c)
+
+a = int(input("Enter a"))
+b = int(input("Enter b"))
+
+sum(a,b)
+'''
+#==================================
+
+def sum(a,b):
+    c = a+b
+    return c
+
+def mul(a,b):
+    c = a*b
+    return c
+
+def mainlogic():
+    x = sum(10,20)
+    y = mul(3,4)
+    print("sum:",x)
+    print("multi:",y)
+
+mainlogic()
+

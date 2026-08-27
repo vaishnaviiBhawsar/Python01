@@ -1,0 +1,28 @@
+r = int(input("Enter num of rows"))
+c = int(input("Enter num of columns"))
+
+matrix = []
+
+for i in range(r):
+    row = []
+    for j in range(c):
+      x = int(input("enter elemnts"))
+      row.append(x)
+    matrix.append(row)
+
+print("\n matrix:")
+
+for i in range(r):
+   for j in range(c):
+      print(matrix[i][j],end = " ")
+   print()
+
+sum = 0
+
+for i in matrix:
+   for j in i:
+      if j%2!=0:
+            print(j ,end =" ")
+            sum += j
+   print()
+print(sum)
